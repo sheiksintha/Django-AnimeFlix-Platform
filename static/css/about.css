@@ -1,0 +1,52 @@
+.custom-navbar{
+    padding:28px 28px;
+    background:#000;
+    border-bottom:1px solid rgba(255,255,255,0.05);
+}
+.logo{
+    color:#ffc107 !important;
+    font-size:3rem;
+    font-weight:700;
+}
+
+.nav-gap{
+    gap:40px;
+}
+
+.nav-link{
+    font-size:1.2rem;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#ffc107 !important;
+}
+
+@media(max-width:991px){
+
+    .custom-navbar{
+        padding:22px;
+    }
+
+    .nav-gap{
+        gap:10px;
+        margin-top:20px;
+    }
+
+
+}
+.about-section{
+    margin-top:-20px;
+}
+.about-hero{
+    padding:90px 20px 70px;
+    background:
+    linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.8)),
+    url('images/hero.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    border-radius:0 0 30px 30px;
+}

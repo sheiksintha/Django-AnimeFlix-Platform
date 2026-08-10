@@ -1,0 +1,416 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>AnimeFlix Contact</title>
+
+  <!-- Bootstrap -->
+
+  <link
+  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+  rel="stylesheet">
+
+  <!-- CSS -->
+   <link rel="icon" type="image/png" href="{% static 'images/favicon.png' %}">
+  <link rel="stylesheet" href="{% static 'css/contact.css' %}">
+  
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-black custom-navbar">
+
+<div class="container-fluid">
+
+<a class="navbar-brand logo"
+href="#">
+AnimeFlix
+</a>
+
+<button
+class="navbar-toggler border-0"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div
+class="collapse navbar-collapse"
+id="navbarNav">
+
+<ul class="navbar-nav ms-auto align-items-lg-center nav-gap text-center">
+
+<li class="nav-item">
+<a class="nav-link text-white fw-semibold"
+href="/">
+Home
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link text-white fw-semibold"
+href="{% url 'abt' %}">
+About
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link text-warning fw-bold"
+href="{% url 'ctct' %}">
+Contact
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link text-white fw-semibold"
+href="{% url 'tv' %}">
+Shows
+</a>
+</li>
+{% if request.user.username == "" %}
+<li class="nav-item">
+<a class="nav-link text-white fw-semibold"
+href="{% url 'pic' %}">
+Login
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link text-white fw-semibold"
+href="{% url 'rst' %}">
+Register
+</a>
+</li>
+{% else %}
+<li class="nav-item">
+<a class="nav-link text-white fw-semibold"
+href="/logout">
+Logout
+</a>
+</li>
+{% endif %}
+
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+<!-- Hero Section -->
+
+<section class="hero-section">
+
+  <div class="overlay"></div>
+
+  <div class="container hero-content">
+
+    <div class="row align-items-center">
+
+      <div class="col-lg-6">
+
+        <span class="mini-title">
+          CONTACT ANIMEFLIX
+        </span>
+
+        <h1 class="hero-title">
+          Connect With The Anime Universe
+        </h1>
+
+        <p class="hero-text">
+
+          Have questions about subscriptions, streaming,
+          anime collections, or premium access?
+          Our AnimeFlix support team is ready 24/7.
+
+        </p>
+
+        <div class="hero-buttons">
+
+          <button class="btn hero-btn">
+            Contact Support
+          </button>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-6 hero-image">
+
+    <img
+    src="{% static 'images/image copy.png' %}"
+    class="img-fluid"
+    alt="AnimeFlix">
+
+</div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Contact Cards -->
+
+<section class="contact-cards">
+
+  <div class="container">
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+
+        <div class="card-box">
+
+          <h3>Email Support</h3>
+
+          <p>
+            support@animeflix.com
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+        <div class="card-box">
+
+          <h3>Call Us</h3>
+
+          <p>
+            +1 234 567 890
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="col-md-4">
+
+        <div class="card-box">
+
+          <h3>Head Office</h3>
+
+          <p>
+            Tokyo Street, New York
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Contact Form -->
+
+<section class="contact-section">
+
+  <div class="container">
+
+    <div class="row align-items-center g-5">
+
+      <!-- Left -->
+
+      <div class="col-lg-5">
+
+        <div class="contact-info">
+
+          <h2>
+            Why Contact AnimeFlix?
+          </h2>
+
+          <p>
+
+            AnimeFlix provides premium anime streaming
+            with HD & 4K quality, multi-device support,
+            exclusive anime collections, and fast performance.
+
+          </p>
+
+          <div class="info-item">
+
+            <h5>24/7 Premium Support</h5>
+
+            <p>
+              Instant help for streaming and account issues.
+            </p>
+
+          </div>
+
+          <div class="info-item">
+
+            <h5>Business Enquiries</h5>
+
+            <p>
+              Contact us for collaborations and partnerships.
+            </p>
+
+          </div>
+
+          <div class="info-item">
+
+            <h5>Technical Assistance</h5>
+
+            <p>
+              Fix playback and login problems quickly.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Right -->
+
+      <div class="col-lg-7">
+
+        <div class="contact-form">
+
+          <h2 class="form-title">
+            Send A Message
+          </h2>
+
+          <form method="POST">
+              {% csrf_token %}
+
+            <div class="row">
+
+              <div class="col-md-6 mb-4">
+
+                <input
+                type="text"
+                name="name"
+                class="form-control custom-input"
+                placeholder="Full Name">
+
+              </div>
+
+              <div class="col-md-6 mb-4">
+
+                <input
+                type="email"
+                name="email"
+                class="form-control custom-input"
+                placeholder="Email Address">
+
+              </div>
+
+            </div>
+
+            <div class="mb-4">
+
+              <input
+              type="text"
+              name="subject"
+              class="form-control custom-input"
+              placeholder="Subject">
+
+            </div>
+
+            <div class="mb-4">
+
+              <textarea name="message"
+              rows="6"
+              class="form-control custom-input"
+              
+              placeholder="Write Your Message"></textarea>
+
+            </div>
+
+            <button class="btn submit-btn">
+
+              Send Message
+
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Footer -->
+<footer class="bg-black border-top border-secondary py-5">
+
+  <div class="container">
+
+    <div class="row text-center text-md-start">
+
+      <!-- Company -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-warning fw-bold">
+          AnimeFlix Entertainment Pvt. Ltd.
+        </h5>
+
+        <p class="text-light">
+          Streaming the Best Anime Worldwide
+        </p>
+      </div>
+
+      <!-- Location -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-warning">
+          📍Location
+        </h5>
+
+        <p class="text-secondary">
+          New York, America
+        </p>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-warning">
+          📞Contact
+        </h5>
+
+        <p class="text-secondary mb-1">
+          support@animeflix.com
+        </p>
+
+        <p class="text-secondary">
+          +1 234 567 890
+        </p>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <p class="text-center text-secondary mb-0">
+      © 2026 AnimeFlix. All Rights Reserved.
+    </p>
+
+  </div>
+
+</footer>
+
+<!-- Bootstrap JS -->
+
+<script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+</body>
+</html>

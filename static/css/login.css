@@ -1,0 +1,391 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+
+    font-family:Arial,sans-serif;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,0.20),
+    rgba(0,0,0,0.52)
+    ),
+    url('/static/images/login-bg.png');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+
+    overflow-x:hidden;
+}
+
+
+.overlay{
+
+    min-height:calc(100vh - 95px);
+
+    display:flex;
+
+    align-items:center;
+
+    padding:70px 30px;
+}
+
+/* SIDE CONTENT */
+
+.side-content{
+
+    max-width:500px;
+}
+
+/* TITLE */
+
+.main-title{
+
+    font-size:4rem;
+
+    font-weight:700;
+
+    margin-bottom:25px;
+}
+
+/* TEXT */
+
+.main-text{
+
+    font-size:1.2rem;
+
+    color:#d1d5db;
+
+    margin-bottom:35px;
+
+    line-height:1.7;
+}
+
+/* FEATURE BOX */
+
+.feature-box{
+
+    background:rgba(255,255,255,0.08);
+
+    border:1px solid rgba(255,193,7,0.25);
+
+    padding:16px 22px;
+
+    border-radius:15px;
+
+    backdrop-filter:blur(10px);
+
+    font-size:1rem;
+}
+
+/* LOGIN CARD */
+
+.login-card{
+
+    width:100%;
+
+    max-width:390px;
+
+    background:rgba(5,10,25,0.88);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:22px;
+
+    padding:35px 30px;
+
+    border:1px solid rgba(255,193,7,0.08);
+
+    box-shadow:
+    0 0 30px rgba(0,0,0,0.45);
+}
+
+/* CARD LOGO */
+
+.card-logo{
+
+    color:#ffc107;
+
+    text-align:center;
+
+    font-size:3rem;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+}
+
+/* SUBTITLE */
+
+.subtitle{
+
+    color:#d1d5db;
+
+    text-align:center;
+
+    line-height:1.6;
+
+    font-size:0.95rem;
+
+    margin-bottom:25px;
+}
+
+/* INPUT */
+
+.form-control{
+
+    background:#0f172a !important;
+
+    border:none !important;
+
+    border-radius:14px;
+
+    padding:14px 16px;
+
+    color:white !important;
+
+    font-size:0.95rem;
+}
+
+.form-control::placeholder{
+
+    color:#94a3b8;
+}
+
+.form-control:focus{
+
+    background:#111827 !important;
+
+    border:1px solid #ffc107 !important;
+
+    box-shadow:none !important;
+}
+
+/* REMEMBER */
+
+.remember{
+
+    color:#d1d5db;
+
+    font-size:0.85rem;
+}
+
+/* FORGOT */
+
+.forgot-link{
+
+    color:#ffc107;
+
+    text-decoration:none;
+
+    font-size:0.85rem;
+
+    font-weight:600;
+}
+
+/* BUTTON */
+
+.btn-warning{
+
+    background:#ffc107 !important;
+
+    border:none !important;
+
+    color:black !important;
+
+    font-size:1rem;
+
+    transition:0.3s;
+}
+
+.btn-warning:hover{
+
+    background:#ffcd39 !important;
+
+    transform:translateY(-2px);
+}
+
+/* DIVIDER */
+
+.divider{
+
+    display:flex;
+
+    align-items:center;
+
+    margin:22px 0;
+}
+
+.divider::before,
+.divider::after{
+
+    content:'';
+
+    flex:1;
+
+    border-bottom:1px solid rgba(255,255,255,0.10);
+}
+
+.divider span{
+
+    padding:0 12px;
+
+    color:#9ca3af;
+
+    font-size:0.85rem;
+}
+
+/* REGISTER */
+
+.register-text{
+
+    text-align:center;
+
+    color:#9ca3af;
+
+    font-size:0.9rem;
+}
+
+.register-text a{
+
+    color:#ffc107;
+
+    text-decoration:none;
+
+    font-weight:700;
+}
+
+/* FOOTER */
+
+footer{
+
+    background:#000;
+}
+
+/* TABLET */
+
+@media(max-width:991px){
+
+
+    .overlay{
+
+        padding:50px 20px;
+    }
+
+    .side-content{
+
+        text-align:center;
+
+        margin-bottom:50px;
+
+        max-width:100%;
+    }
+
+    .main-title{
+
+        font-size:3rem;
+    }
+
+    .feature-box{
+
+        max-width:450px;
+
+        margin-left:auto;
+        margin-right:auto;
+    }
+
+}
+
+/* MOBILE */
+
+@media(max-width:576px){
+
+    .overlay{
+
+        padding:35px 15px;
+    }
+
+    .main-title{
+
+        font-size:2.3rem;
+    }
+
+    .main-text{
+
+        font-size:1rem;
+    }
+
+    .feature-box{
+
+        font-size:0.9rem;
+
+        padding:14px 16px;
+    }
+
+    .login-card{
+
+        padding:28px 20px;
+    }
+
+    .card-logo{
+
+        font-size:2.2rem;
+    }
+
+    .subtitle{
+
+        font-size:0.82rem;
+    }
+
+    .form-control{
+
+        padding:12px 14px;
+    }
+
+} 
+.custom-navbar{
+    padding:28px 40px;
+    background:#000;
+    border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.logo{
+    color:#ffc107 !important;
+    font-size:3rem;
+    font-weight:700;
+}
+
+.nav-gap{
+    gap:40px;
+}
+
+.nav-link{
+    font-size:1.2rem;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#ffc107 !important;
+}
+
+@media(max-width:991px){
+
+    .custom-navbar{
+        padding:22px;
+    }
+
+    .nav-gap{
+        gap:10px;
+        margin-top:20px;
+    }
+
+}
